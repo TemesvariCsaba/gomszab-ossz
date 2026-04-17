@@ -13,6 +13,11 @@ class ParentViewElement{
         this.#div = document.createElement("div")
         this.#div.id = id
 
+        const p = document.createElement("div")
+        p.innerText = "id: "+id
+        p.classList.add("head")
+        this.#div.appendChild(p)
+
     }
     /**
      * @returns {HTMLDivElement}
@@ -29,6 +34,11 @@ class ParentViewElement{
         parent.appendChild(this.#div)
         
 
+    }
+    activate(id){
+        if(this.id ==id){
+            id.classList.remove("hidden")
+        }
     }
 }
 export {ParentViewElement}
