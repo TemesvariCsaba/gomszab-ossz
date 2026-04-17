@@ -1,0 +1,1 @@
+# gomszab-ossz
